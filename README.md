@@ -1,8 +1,8 @@
 # Academic and Industry Project Portfolio
 
 **Bisma Salman**  
-Electrical Engineering Graduate – NUST, Pakistan  
-Assistant Manager, Takhleeq Office – Habib University, Pakistan
+Electrical Engineering Graduate - NUST, Pakistan  
+Assistant Manager, Takhleeq Office - Habib University, Pakistan
 
 ## About This Portfolio
 
@@ -44,15 +44,15 @@ The industry projects presented here are collaborative engineering efforts devel
 | Project | Institution | Cohort | Status |
 |---|---|---|---|
 | NeuroVRET | NUST-PNEC | 2025 | Completed |
-| SUPARCO – Antenna Design and ML Surrogate Modelling | Habib University | 2026 | Completed |
-| Toyota – Wearable Eye-Tracking System | Habib University | 2027 | In Progress |
-| MIDAS Safety – Smart Manufacturing Surveillance | Habib University | 2027 | In Progress |
-| Dawlance – Production Planning and Cost Optimisation | Habib University | 2027 | In Progress |
+| SUPARCO - Antenna Design and ML Surrogate Modelling | Habib University | 2026 | Completed |
+| Toyota - Wearable Eye-Tracking System | Habib University | 2027 | In Progress |
+| MIDAS Safety - Smart Manufacturing Surveillance | Habib University | 2027 | In Progress |
+| Dawlance - Production Planning and Cost Optimisation | Habib University | 2027 | In Progress |
 
 ## 1. NeuroVRET – EEG-Based Adaptive Virtual Reality Exposure Therapy
 
 **Institution:** National University of Sciences and Technology (NUST-PNEC)  
-**Cohort:** 2025  
+**Cohort:** 2024-2025  
 **Status:** Completed  
 **Role:** Final-Year Project Team Member  
 **Achievement:** Rector’s Gold Medal for Best Final-Year Project
@@ -70,13 +70,13 @@ My primary contributions involved EEG signal preprocessing, feature extraction, 
 - Real-time emotion recognition
 - Adaptive virtual reality systems
 
-**Supporting evidence:** Final-year project report, experimental results, system architecture and prototype screenshots.
+[View Technical Report](./01_NeuroVRET_Report.pdf)
 
 ## 2. SUPARCO - Antenna Design and Machine Learning-Based Surrogate Modelling
 
 **Institution:** Habib University  
 **Industry Partner:** SUPARCO  
-**Cohort:** 2026  
+**Cohort:** 2025-2026  
 **Status:** Completed  
 **Role:** Project Management and Technical Guidance
 
@@ -95,13 +95,13 @@ The experimental results showed that surrogate-model accuracy varied across elec
 - Regression model evaluation
 - Electromagnetic simulation and physics-based verification
 
-**Supporting evidence:** Technical report, simulation results, regression model comparison plots and comparisons between surrogate predictions and HFSS results.
+[View Technical Report](./02_SUPARCO_Antenna_ML_Report.pdf)
 
 ## 3. Toyota – Wearable Eye-Tracking and Vision System
 
 **Institution:** Habib University  
 **Industry Partner:** Toyota Indus Motor Company  
-**Cohort:** 2027  
+**Cohort:** 2026-2027  
 **Status:** In Progress  
 **Role:** Project Management and Technical Guidance
 
@@ -123,13 +123,13 @@ Further work is required to establish reliable pupil-detection performance, vali
 - Embedded vision and synchronized image acquisition
 - Experimental benchmarking
 
-**Supporting evidence:** Technical report, preliminary pupil-detection benchmarks, calibration experiments, hardware prototype photographs and dashboard screenshots.
+[View Technical Report](./03_Toyota_Eye_Tracking_Report.pdf)
 
 ## 4. MIDAS Safety – Computer Vision-Based Smart Manufacturing Surveillance
 
 **Institution:** Habib University  
 **Industry Partner:** MIDAS Safety  
-**Cohort:** 2027  
+**Cohort:** 2026-2027  
 **Status:** In Progress  
 **Role:** Project Management and Technical Guidance
 
@@ -151,13 +151,13 @@ The reported experimental metrics represent preliminary prototype evaluations ra
 - Preliminary model performance evaluation
 - Automated compliance monitoring and alert management
 
-**Supporting evidence:** Technical report, preliminary model evaluation results, object detection screenshots and system architecture documentation.
+[View Technical Report](./04_MIDAS_AI_Surveillance_Report.pdf)
 
 ## 5. Dawlance – Industrial Production Planning and Cost Optimisation Platform
 
 **Institution:** Habib University  
 **Industry Partner:** Dawlance  
-**Cohort:** 2027  
+**Cohort:** 2026-2027  
 **Status:** In Progress  
 **Role:** Project Management and Technical Guidance
 
@@ -182,11 +182,11 @@ The current results represent preliminary evaluations of the proposed planning f
 - Exploratory local LLM-based checking
 - Data-driven decision support
 
-**Supporting evidence:** Technical report, statistical and optimisation methodologies, preliminary comparative results and system design documentation.
+[View Technical Report](./05_Dawlance_IPPCOP_Report.pdf)
 
 ## Confidentiality and Data Availability
 
-The industry-sponsored projects included in this portfolio involve confidentiality obligations and signed non-disclosure agreements (NDAs) with industry partners.
+The industry-sponsored projects included in this portfolio involve confidentiality obligations with industry partners.
 
 To respect these obligations, proprietary datasets, restricted source code, internal operational information and commercially sensitive materials are not publicly distributed through this repository.
 
